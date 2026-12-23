@@ -156,7 +156,7 @@ const handleRetry = () => {
                 onClick={() => setIsOpen((previous) => !previous)}
                 whileHover={{ scale: 1.08 }}
                 whileTap={{ scale: 0.94 }}
-                className="fixed bottom-6 right-6 z-[100] flex h-14 w-14 items-center justify-center rounded-full bg-cyan-400 text-slate-950 shadow-lg shadow-cyan-400/30 transition-colors hover:bg-cyan-300"
+                className="fixed bottom-20 right-6 z-[100] flex h-14 w-14 items-center justify-center rounded-full bg-cyan-400 text-slate-950 shadow-lg shadow-cyan-400/30 transition-colors hover:bg-cyan-300"
                 aria-label={
                     isOpen
                         ? "Close AI assistant"
